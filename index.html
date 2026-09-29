@@ -2,1177 +2,1615 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deepanshu Verma</title>
-    <link rel="icon" href="./icon.png" type="image/x-icon" />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport" />
+  <meta content="#080808" name="theme-color" />
+  <meta
+    content="Deepanshu Verma — Senior Software Engineer specializing in Java, Spring Boot, React.js, microservices, REST APIs, MongoDB and MySQL."
+    name="description" />
+  <meta content="Deepanshu Verma — Senior Software Engineer" property="og:title" />
+  <meta content="Java • Spring Boot • React.js • Microservices • Cloud" property="og:description" />
+  <title>
+    Deepanshu Verma — Senior Software Engineer
+  </title>
+  <link rel="icon" href="./icon.png" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <Link rel="stylesheet" href="styles.css">
+  </Link>
+  <meta
+    content="Deepanshu Verma, Java, Spring Boot, React.js, Full Stack Developer, Microservices, REST API, MongoDB, MySQL"
+    name="keywords" />
+  <link as="image" href="assets/deepanshu-cutout.png" rel="preload" />
 </head>
 
 <body>
-    <!-- Loading Animation -->
-    <div class="loader-wrapper">
-        <div class="loader">
-            <div class="loader-inner">
-                <div class="loader-line-wrap">
-                    <div class="loader-line"></div>
-                </div>
-                <div class="loader-line-wrap">
-                    <div class="loader-line"></div>
-                </div>
-                <div class="loader-line-wrap">
-                    <div class="loader-line"></div>
-                </div>
-                <div class="loader-line-wrap">
-                    <div class="loader-line"></div>
-                </div>
-                <div class="loader-line-wrap">
-                    <div class="loader-line"></div>
-                </div>
-            </div>
-        </div>
+  <div class="grain">
+  </div>
+  <nav id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">
+        DV
+        <span>
+          .
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="#about">
+          ABOUT
+        </a>
+        <a href="#skills">
+          SKILLS
+        </a>
+        <a href="#projects">
+          PROJECTS
+        </a>
+        <a href="#experience">
+          EXPERIENCE
+        </a>
+        <a href="#education">
+          EDUCATION
+        </a>
+        <a class="nav-cta" href="#contact">
+          CONTACT
+        </a>
+      </div>
+      <button aria-label="Open menu" class="menu" id="menu">
+        ☰
+      </button>
     </div>
-
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg">
-        <div class="container">
-            <a class="navbar-brand" href="#">
-                <span class="logo-text">DV</span>
-                <span class="logo-name">Deepanshu Verma</span>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">
+        ABOUT
+      </a>
+      <a href="#skills">
+        SKILLS
+      </a>
+      <a href="#projects">
+        PROJECTS
+      </a>
+      <a href="#experience">
+        EXPERIENCE
+      </a>
+      <a href="#education">
+        EDUCATION
+      </a>
+      <a href="#misc">
+        MORE
+      </a>
+      <a href="#contact">
+        CONTACT
+      </a>
+    </div>
+  </nav>
+  <main>
+    <section class="hero" id="home">
+      <div class="orb one">
+      </div>
+      <div class="orb two">
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy-wrap">
+          <div class="eyebrow">
+            Senior Software Engineer / Full Stack Developer
+          </div>
+          <h1>
+            Build.
+            <span class="outline">
+              Scale.
+            </span>
+            <br />
+            Deliver.
+          </h1>
+          <p class="hero-copy">
+            I'm
+            <b>
+              Deepanshu Verma
+            </b>
+            — a full-stack engineer building scalable enterprise applications with
+            <span class="typing" id="typing">
+            </span>
+            .
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">
+              VIEW MY WORK ↗
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
-                </ul>
-                <button id="dark-mode-toggle" class="btn btn-outline-primary ms-3">
-                    <i class="fas fa-moon" id="dark-mode-icon"></i>
-                </button>
+            <a class="btn" href="#contact">
+              CONTACT ME ↗
+            </a>
+            <a class="btn" href="assets/Deepanshu-Verma-Resume.pdf" target="_blank">
+              DOWNLOAD CV ↓
+            </a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta">
+              <strong>
+                6+
+              </strong>
+              <span>
+                Years Experience
+              </span>
             </div>
-        </div>
-    </nav>
-
-    <section id="name" class="hero-section">
-        <div class="hero-background">
-            <div class="hero-particles"></div>
-            <div class="hero-gradient"></div>
-        </div>
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-badge animate__animated animate__fadeInDown">
-                    <span>👋 Welcome to my portfolio</span>
-                </div>
-                <h1 class="hero-title animate__animated animate__fadeInUp">
-                    Hi, I'm <span class="gradient-text">Deepanshu Verma</span>
-                </h1>
-                <p class="hero-subtitle animate__animated animate__fadeInUp animate__delay-1s">
-                    Full Stack Developer crafting digital experiences with
-                    <br><span class="typing-text"></span>
-                </p>
-                <div class="hero-stats animate__animated animate__fadeInUp animate__delay-2s">
-                    <div class="stat-item">
-                        <span class="stat-number" data-count="6">0</span>
-                        <span class="stat-label">Years Experience</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number" data-count="11">0</span>
-                        <span class="stat-label">Projects Completed</span>
-                    </div>
-                </div>
-                <div class="hero-cta animate__animated animate__fadeInUp animate__delay-3s">
-                    <a href="#contact" class="btn btn-primary cta-button pulse-animate">
-                        <i class="fas fa-envelope"></i>
-                        Get In Touch
-                    </a>
-                    <a href="#projects" class="btn btn-outline cta-button float-animate">
-                        <i class="fas fa-eye"></i>
-                        View My Work
-                    </a>
-                    <a href="./MyResume.pdf" target="_blank" download class="btn btn-secondary cta-button"
-                        onclick="event.stopPropagation();">
-                        <i class="fas fa-download"></i>
-                        Download CV
-                    </a>
-                </div>
+            <div class="meta">
+              <strong>
+                11
+              </strong>
+              <span>
+                Projects Listed
+              </span>
             </div>
+            <div class="meta">
+              <strong>
+                5
+              </strong>
+              <span>
+                Companies
+              </span>
+            </div>
+          </div>
         </div>
-        <div class="hero-scroll animate__animated animate__fadeInUp animate__delay-4s">
-            <span>Scroll to explore</span>
-            <div class="scroll-icon"></div>
+        <div class="hero-visual hero-3d" id="heroVisual">
+          <canvas aria-label="Interactive 3D portrait of Deepanshu Verma" id="hero3d">
+          </canvas>
+          <div class="hero-3d-ui hero-3d-top">
+            <span class="hud-dot">
+            </span>
+            <span>
+              INTERACTIVE PROFILE
+            </span>
+          </div>
+          <div class="hero-3d-ui hero-3d-bottom">
+            <span>
+              DRAG / MOVE
+            </span>
+            <span class="hud-line">
+            </span>
+            <span>
+              DEPTH 03
+            </span>
+          </div>
+          <div class="model-status" id="modelStatus"><span class="status-spinner"></span><span>LOADING 3D MODEL</span>
+          </div>
+          <div class="portrait-fallback" aria-hidden="true">
+            <img class="depth" alt="" src="assets/deepanshu-cutout.png" />
+            <img alt="Deepanshu Verma professional portrait" src="assets/deepanshu-cutout.png" />
+          </div>
+          <div class="portrait-card hero-card-3d">
+            <img alt="Deepanshu Verma" src="assets/deepanshu-original.png" />
+            <div class="status">
+              <span>
+                <i class="status-dot">
+                </i>
+                OPEN TO OPPORTUNITIES
+              </span>
+              <span>
+                2026
+              </span>
+            </div>
+          </div>
+          <div class="hero-tag">
+            JAVA · SPRING BOOT
+            <br />
+            REACT · MICROSERVICES
+          </div>
         </div>
-        <div class="hero-pattern"></div>
+      </div>
+      <div class="hero-scroll">
+        SCROLL TO EXPLORE
+      </div>
     </section>
-
-    <div class="main-container">
-        <div class="row">
-            <div class="col col-lg-4">
-                <!-- Profile Section -->
-                <section id="profile" class="section profile animate__animated animate__fadeInLeft">
-                    <div class="profile-card">
-                        <div class="profile-picture-wrapper">
-                            <img src="./img-D.jpg" alt="Deepanshu Verma" class="profile-picture" />
-                            <div class="profile-overlay">
-                                <div class="social-links">
-                                    <a href="https://github.com/deepanshu1531" target="_blank"
-                                        rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-                                    <a href="https://linkedin.com/in/deepanshu-verma-299405195" target="_blank"
-                                        rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
-                                    <a href="mailto:vermadeepanshu201@gmail.com"><i class="fas fa-envelope"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                        <h2 class="profile-name">Deepanshu Verma</h2>
-                        <p class="profile-title">Full Stack Developer</p>
-                        <div class="profile-badges">
-                            <span class="badge">Java</span>
-                            <span class="badge">Spring Boot</span>
-                            <span class="badge">React.js</span>
-                            <span class="badge">REST API</span>
-                            <span class="badge">Microservices</span>
-                            <span class="badge">MySQL</span>
-                            <span class="badge">MongoDB</span>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Contact Section -->
-                <section id="contact" class="section contact animate__animated animate__fadeInLeft">
-                    <div class="section-header">
-                        <h2><i class="fas fa-envelope"></i> Contact Me</h2>
-                    </div>
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <a href="mailto:vermadeepanshu201@gmail.com">vermadeepanshu201@gmail.com</a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fab fa-github"></i>
-                            <a href="https://github.com/deepanshu1531" target="_blank"
-                                rel="noopener noreferrer">github.com/deepanshu1531</a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fab fa-linkedin"></i>
-                            <a href="https://linkedin.com/in/deepanshu-verma-299405195" target="_blank"
-                                rel="noopener noreferrer">linkedin.com/in/deepanshu-verma-299405195</a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <a href="tel:+919131283011">+91-9131283011</a>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Resume Section -->
-                <section id="resume" class="section resume animate__animated animate__fadeInLeft">
-                    <div class="section-header">
-                        <h2><i class="fas fa-file-alt"></i> Resume</h2>
-                    </div>
-                    <div class="resume-container">
-                        <iframe src="./MyResume.pdf" width="100%" height="500px">
-                            Your browser does not support iframes.
-                        </iframe>
-                        <a href="./MyResume.pdf" target="_blank" download class="btn btn-download">
-                            <i class="fas fa-download"></i> Download Resume
-                        </a>
-                    </div>
-                </section>
-            </div>
-
-            <div class="col">
-                <!-- About Section -->
-                <section id="about" class="section about animate__animated animate__fadeInRight">
-                    <div class="section-header">
-                        <h2><i class="fas fa-user"></i> About Me</h2>
-                    </div>
-                    <div class="about-content">
-                        <p class="about-text">
-                            I am a passionate Full Stack Developer with expertise in Java, Spring Boot, React JS, MySQL, and
-                            MongoDB.
-                            Focused on building efficient and scalable solutions, I thrive on learning and applying new
-                            technologies to solve complex problems while continuously enhancing my skills.
-                        </p>
-                        <div class="about-highlights">
-                            <div class="highlight-card" data-aos="fade-up" data-aos-delay="100">
-                                <div class="highlight-icon">
-                                    <i class="fas fa-laptop-code"></i>
-                                </div>
-                                <h3>Full Stack Development</h3>
-                                <p>Building end-to-end solutions with modern technologies and best practices</p>
-                                <div class="highlight-number">01</div>
-                            </div>
-                            <div class="highlight-card" data-aos="fade-up" data-aos-delay="200">
-                                <div class="highlight-icon">
-                                    <i class="fas fa-lightbulb"></i>
-                                </div>
-                                <h3>Problem Solving</h3>
-                                <p>Creative solutions to complex technical challenges with innovative approaches</p>
-                                <div class="highlight-number">02</div>
-                            </div>
-                            <div class="highlight-card" data-aos="fade-up" data-aos-delay="300">
-                                <div class="highlight-icon">
-                                    <i class="fas fa-rocket"></i>
-                                </div>
-                                <h3>Continuous Learning</h3>
-                                <p>Always expanding my skill set with emerging technologies and industry trends</p>
-                                <div class="highlight-number">03</div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Skills Section -->
-                <section id="skills" class="section skills animate__animated animate__fadeInRight">
-                    <div class="section-header">
-                        <h2><i class="fas fa-code"></i> Technologies & Tools</h2>
-                    </div>
-                    <div class="skills-container">
-                        <div class="skill-category">
-                            <h3><i class="fas fa-language"></i> Languages</h3>
-                            <div class="skills-grid">
-                                <div class="skill-item" data-skill="90">
-                                    <span>Java(core + advanced)</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 90%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="85">
-                                    <span>JavaScript(Node.js, React.js)</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 85%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="80">
-                                    <span>SQL</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 80%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="75">
-                                    <span>MongoDB</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 75%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="85">
-                                    <span>HTML/CSS</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 85%"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="skill-category">
-                            <h3><i class="fas fa-layer-group"></i> Frameworks/Libraries</h3>
-                            <div class="skills-grid">
-                                <div class="skill-item" data-skill="88">
-                                    <span>Spring Boot</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 88%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="80">
-                                    <span>Spring MVC</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 80%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="82">
-                                    <span>React JS</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 82%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="80">
-                                    <span>REST API</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 80%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="80">
-                                    <span>RabbitMQ</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 80%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="80">
-                                    <span>Microservices</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 80%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="80">
-                                    <span>Redis</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 80%"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="skill-category">
-                            <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
-                            <div class="skills-grid">
-                                <div class="skill-item" data-skill="85">
-                                    <span>Git/GitHub</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 85%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="80">
-                                    <span>MySQL Workbench</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 80%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="90">
-                                    <span>Eclipse</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 90%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="90">
-                                    <span>IntelliJ</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 90%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="88">
-                                    <span>VS Code</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 88%"></div>
-                                    </div>
-                                </div>
-                                <div class="skill-item" data-skill="75">
-                                    <span>Postman</span>
-                                    <div class="skill-bar">
-                                        <div class="skill-progress" style="width: 75%"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Projects Section -->
-                <section id="projects" class="section projects animate__animated animate__fadeInRight">
-                    <div class="section-header">
-                        <h2><i class="fas fa-project-diagram"></i> Projects</h2>
-                    </div>
-                    <div class="projects-container">
-                        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-                            <div class="project-image">
-                            </div>
-                            <div class="project-content">
-                                <div class="project-header">
-                                    <h3>DDCS Rule PAPI and GTU Fullfillment PAPI</h3>
-                                    <span class="project-badge fullstack">Fullstack</span>
-                                </div>
-                                <p class="project-client">Wipro Client Project - Rule PAPI and Fullfilment PAPI</p>
-                                <p class="project-desc">A digital onboarding and workflow orchestration platform used for customer
-                                    onboarding journeys, request validation, workflow management, notification
-                                    processing, and integration with downstream fulfillment services and a backend
-                                    fulfillment platform.
-
-                                </p>
-                                <div class="project-tech-stack">
-                                    <span class="tech-tag">Java</span>
-                                    <span class="tech-tag">Spring Boot</span>
-                                    <span class="tech-tag">SQL</span>
-                                    <span class="tech-tag">Microservices</span>
-                                    <span class="tech-tag">REST API</span>
-                                </div>
-                                <div class="project-footer">
-                                    <span class="project-date">
-                                        <i class="fas fa-calendar"></i>
-                                        2026
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-                            <div class="project-image">
-                            </div>
-                            <div class="project-content">
-                                <div class="project-header">
-                                    <h3>ES - Event Management & Automation System</h3>
-                                    <span class="project-badge fullstack">Fullstack</span>
-                                </div>
-                                <p class="project-client">Clinet Client Project - ES</p>
-                                <p class="project-desc">An automated platform for event planning, registration,
-                                    ticketing, and management with real-time analytics to track performance.
-                                </p>
-                                <div class="project-tech-stack">
-                                    <span class="tech-tag">Java</span>
-                                    <span class="tech-tag">Spring Boot</span>
-                                    <span class="tech-tag">React.js</span>
-                                    <span class="tech-tag">SQL</span>
-                                    <span class="tech-tag">Microservices</span>
-                                    <span class="tech-tag">REST API</span>
-                                </div>
-                                <div class="project-footer">
-                                    <span class="project-date">
-                                        <i class="fas fa-calendar"></i>
-                                        2023
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-                            <div class="project-image">
-                            </div>
-                            <div class="project-content">
-                                <div class="project-header">
-                                    <h3>Spectrum Application</h3>
-                                    <span class="project-badge fullstack">Fullstack</span>
-                                </div>
-                                <p class="project-client">TCS Client Project - Spectrum Application</p>
-                                <p class="project-desc">Developed a comprehensive full-stack application for GIA with
-                                    robust architecture, featuring advanced data processing and user management
-                                    capabilities.</p>
-                                <div class="project-tech-stack">
-                                    <span class="tech-tag">Java</span>
-                                    <span class="tech-tag">Spring Boot</span>
-                                    <span class="tech-tag">React.js</span>
-                                    <span class="tech-tag">SQL</span>
-                                </div>
-                                <div class="project-footer">
-                                    <span class="project-date">
-                                        <i class="fas fa-calendar"></i>
-                                        2022
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-                            <div class="project-image">
-                            </div>
-                            <div class="project-content">
-                                <div class="project-header">
-                                    <h3>CSC API</h3>
-                                    <span class="project-badge backend">Backend</span>
-                                </div>
-                                <p class="project-client">Wipro Client Project - CSC API</p>
-                                <p class="project-desc">Backend system created to manage comprehensive project details and employee
-                                    information for client projects. The system streamlines operations by automating
-                                    workflows, ensuring data accuracy, and providing secure APIs for seamless integration
-                                    with other modules
-                                </p>
-                                <div class="project-tech-stack">
-                                    <span class="tech-tag">Java</span>
-                                    <span class="tech-tag">Spring Boot</span>
-                                    <span class="tech-tag">SQL</span>
-                                    <span class="tech-tag">Microservices</span>
-                                    <span class="tech-tag">REST API</span>
-                                </div>
-                                <div class="project-footer">
-                                    <span class="project-date">
-                                        <i class="fas fa-calendar"></i>
-                                        2021
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="project-card" data-aos="fade-up" data-aos-delay="300">
-                            <div class="project-image">
-                            </div>
-                            <div class="project-content">
-                                <div class="project-header">
-                                    <h3>Issue Tracking Application</h3>
-                                    <span class="project-badge frontend">Frontend</span>
-                                </div>
-                                <p class="project-client">Wipro - FED Training Capstone Project</p>
-                                <p class="project-desc">A comprehensive issue tracking system allowing authenticated
-                                    users to manage issues with full CRUD operations. Features user authentication,
-                                    real-time updates, and intuitive interface design.</p>
-                                <div class="project-tech-stack">
-                                    <span class="tech-tag">React.js</span>
-                                    <span class="tech-tag">JSON Server</span>
-                                    <span class="tech-tag">REST API</span>
-                                    <span class="tech-tag">Authentication</span>
-                                </div>
-                                <div class="project-footer">
-                                    <span class="project-date">
-                                        <i class="fas fa-calendar"></i>
-                                        2020
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="project-more">
-                            <button class="btn btn-outline" id="show-more-projects">Show More Projects</button>
-                            <div class="more-projects" id="more-projects">
-                                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
-                                    <div class="project-image">
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-header">
-                                            <h3>Image Slider</h3>
-                                            <span class="project-badge frontend">Frontend</span>
-                                        </div>
-                                        <p class="project-client">Wipro - Microsoft Project</p>
-                                        <p class="project-desc">A dynamic React application component that randomly
-                                            selects and displays images from a collection of 1000+ internet images,
-                                            featuring smooth transitions and responsive design.</p>
-                                        <div class="project-tech-stack">
-                                            <span class="tech-tag">React.js</span>
-                                            <span class="tech-tag">JavaScript</span>
-                                            <span class="tech-tag">CSS3</span>
-                                            <span class="tech-tag">API Integration</span>
-                                        </div>
-                                        <div class="project-footer">
-                                            <span class="project-date">
-                                                <i class="fas fa-calendar"></i>
-                                                2021
-                                            </span>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="project-card">
-                                    <div class="project-image">
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-header">
-                                            <h3>Friday AI - Chatbot</h3>
-                                            <span class="project-badge fullstack">Fullstack</span>
-                                        </div>
-                                        <p class="project-client">Personal Project</p>
-                                        <p class="project-desc">An intelligent chatbot application with 3D avatar
-                                            interface, natural language processing, and voice interaction capabilities
-                                            for enhanced user experience.</p>
-                                        <div class="project-tech-stack">
-                                            <span class="tech-tag">Next.js</span>
-                                            <span class="tech-tag">TypeScript</span>
-                                            <span class="tech-tag">MongoDB</span>
-                                            <span class="tech-tag">AI/ML</span>
-                                        </div>
-                                        <div class="project-footer">
-                                            <span class="project-date">
-                                                <i class="fas fa-calendar"></i>
-                                                2025
-                                            </span>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="project-card">
-                                    <div class="project-image">
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-header">
-                                            <h3>RTCT - Real Time Collaboration Tool</h3>
-                                            <span class="project-badge fullstack">Fullstack</span>
-                                        </div>
-                                        <p class="project-client">Personal Project</p>
-                                        <p class="project-desc">A real-time collaboration platform with task tracking,
-                                            file sharing, and communication features designed for remote teams and
-                                            distributed workflows.</p>
-                                        <div class="project-tech-stack">
-                                            <span class="tech-tag">React.js</span>
-                                            <span class="tech-tag">Java</span>
-                                            <span class="tech-tag">Spring Boot</span>
-                                            <span class="tech-tag">MongoDB</span>
-                                        </div>
-                                        <div class="project-footer">
-                                            <span class="project-date">
-                                                <i class="fas fa-calendar"></i>
-                                                2025
-                                            </span>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="project-card">
-                                    <div class="project-image">
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-header">
-                                            <h3>Eisteddfod Web Application</h3>
-                                            <span class="project-badge fullstack">Fullstack</span>
-                                        </div>
-                                        <p class="project-client">Personal Project</p>
-                                        <p class="project-desc">A comprehensive school web application with various
-                                            modules for administration, teachers, and students, featuring grade
-                                            management and communication tools.</p>
-                                        <div class="project-tech-stack">
-                                            <span class="tech-tag">Node.js</span>
-                                            <span class="tech-tag">Hapi.js</span>
-                                            <span class="tech-tag">React.js</span>
-                                            <span class="tech-tag">MongoDB</span>
-                                        </div>
-                                        <div class="project-footer">
-                                            <span class="project-date">
-                                                <i class="fas fa-calendar"></i>
-                                                2023
-                                            </span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="project-card">
-                                    <div class="project-image">
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-header">
-                                            <h3>Billbook</h3>
-                                            <span class="project-badge fullstack">Fullstack</span>
-                                        </div>
-                                        <p class="project-client">Personal Project</p>
-                                        <p class="project-desc">A REST Web application for managing customer and sales
-                                            details of a jewelry shop with Google Sheets as database, featuring
-                                            inventory and billing management.</p>
-                                        <div class="project-tech-stack">
-                                            <span class="tech-tag">Google Apps Script</span>
-                                            <span class="tech-tag">React.js</span>
-                                            <span class="tech-tag">Google Sheets API</span>
-                                            <span class="tech-tag">REST API</span>
-                                        </div>
-                                        <div class="project-footer">
-                                            <span class="project-date">
-                                                <i class="fas fa-calendar"></i>
-                                                2024
-                                            </span>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="project-card">
-                                    <div class="project-image">
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-header">
-                                            <h3>MyBrowser-Editor</h3>
-                                            <span class="project-badge frontend">Frontend</span>
-                                        </div>
-                                        <p class="project-client">Personal Project</p>
-                                        <p class="project-desc">A powerful React component designed for rich text and
-                                            Java code editing, featuring Monaco Editor integration with syntax
-                                            highlighting, theme toggling, and advanced formatting options.</p>
-                                        <div class="project-tech-stack">
-                                            <span class="tech-tag">React.js</span>
-                                            <span class="tech-tag">Monaco Editor</span>
-                                            <span class="tech-tag">JavaScript</span>
-                                            <span class="tech-tag">CSS3</span>
-                                        </div>
-                                        <div class="project-footer">
-                                            <span class="project-date">
-                                                <i class="fas fa-calendar"></i>
-                                                2024
-                                            </span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Experience Section -->
-                <section id="experience" class="section experience animate__animated animate__fadeInRight">
-                    <div class="section-header">
-                        <h2><i class="fas fa-briefcase"></i> Experience</h2>
-                    </div>
-                    <div class="timeline">
-                        <div class="timeline-item">
-                            <div class="timeline-content">
-                                <h3>Virtusa Consulting Services</h3>
-                                <span class="timeline-date">Aug 2026 - Present</span>
-                                <span class="timeline-position">Sr. Software Developer</span>
-                                <ul class="timeline-details">
-                                    <li>Developed and maintained full-stack applications for client projects</li>
-                                    <li>Collaborated with cross-functional teams to deliver high-quality software
-                                        solutions</li>
-                                    <li>Implemented best practices in coding and system architecture</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-content">
-                                <h3>Wipro Technologies Pvt Ltd</h3>
-                                <span class="timeline-date">Jan 2026 - Jun 2026</span>
-                                <span class="timeline-position">Sr. Software Developer</span>
-                                <ul class="timeline-details">
-                                    <li>Developed and maintained full-stack applications for client projects</li>
-                                    <li>Collaborated with cross-functional teams to deliver high-quality software
-                                        solutions</li>
-                                    <li>Implemented best practices in coding and system architecture</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-content">
-                                <h3>Clinet IT Solutions</h3>
-                                <span class="timeline-date">May 2023 - Present</span>
-                                <span class="timeline-position">Sr. Software Engineer</span>
-                                <ul class="timeline-details">
-                                    <li>Developed and maintained full-stack applications for client projects</li>
-                                    <li>Collaborated with cross-functional teams to deliver high-quality software
-                                        solutions</li>
-                                    <li>Implemented best practices in coding and system architecture</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-content">
-                                <h3>TATA Consultancy Services</h3>
-                                <span class="timeline-date">Oct 2022 - Mar 2023</span>
-                                <span class="timeline-position">System Engineer</span>
-                                <ul class="timeline-details">
-                                    <li>Developed and maintained full-stack applications for client projects</li>
-                                    <li>Collaborated with cross-functional teams to deliver high-quality software
-                                        solutions</li>
-                                    <li>Implemented best practices in coding and system architecture</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-content">
-                                <h3>Wipro Technologies Pvt Ltd</h3>
-                                <span class="timeline-date">Nov 2020 - Oct 2022</span>
-                                <span class="timeline-position">Project Engineer</span>
-                                <ul class="timeline-details">
-                                    <li>Worked on backend development for banking applications</li>
-                                    <li>Participated in all phases of the software development lifecycle</li>
-                                    <li>Provided technical support and troubleshooting for client systems</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Education Section -->
-                <section id="education" class="section education animate__animated animate__fadeInRight">
-                    <div class="section-header">
-                        <h2><i class="fas fa-graduation-cap"></i> Education</h2>
-                    </div>
-                    <div class="timeline">
-                        <div class="timeline-item">
-                            <div class="timeline-content">
-                                <h3>Bachelor of Engineering (CSE)</h3>
-                                <span class="timeline-date">2016 - 2020</span>
-                                <span class="timeline-institution">Global Nature Care Sangathan's Group of Institutions,
-                                    Jabalpur</span>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-content">
-                                <h3>12th Grade</h3>
-                                <span class="timeline-date">2015 - 2016</span>
-                                <span class="timeline-institution">Symbiosis Hr. Sec School</span>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-content">
-                                <h3>10th Grade</h3>
-                                <span class="timeline-date">2013 - 2014</span>
-                                <span class="timeline-institution">St. Xavier's High School</span>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Additional Sections -->
-                <div class="row">
-                    <div class="col-md-6">
-                        <section id="language" class="section language animate__animated animate__fadeInRight">
-                            <div class="section-header">
-                                <h2><i class="fas fa-language"></i> Languages</h2>
-                            </div>
-                            <div class="language-container">
-                                <div class="language-item">
-                                    <span>English</span>
-                                    <div class="language-level">
-                                        <span class="dot active"></span>
-                                        <span class="dot active"></span>
-                                        <span class="dot active"></span>
-                                        <span class="dot active"></span>
-                                        <span class="dot"></span>
-                                    </div>
-                                </div>
-                                <div class="language-item">
-                                    <span>Hindi</span>
-                                    <div class="language-level">
-                                        <span class="dot active"></span>
-                                        <span class="dot active"></span>
-                                        <span class="dot active"></span>
-                                        <span class="dot active"></span>
-                                        <span class="dot active"></span>
-                                    </div>
-                                </div>
-                            </div>
-                        </section>
-                    </div>
-                    <div class="col-md-6">
-                        <section id="interest" class="section interest animate__animated animate__fadeInRight">
-                            <div class="section-header">
-                                <h2><i class="fas fa-heart"></i> Interests</h2>
-                            </div>
-                            <div class="interests-container">
-                                <div class="interest-item">
-                                    <i class="fas fa-paint-brush"></i>
-                                    <span>Drawing</span>
-                                </div>
-                                <div class="interest-item">
-                                    <i class="fas fa-code"></i>
-                                    <span>Coding</span>
-                                </div>
-                                <div class="interest-item">
-                                    <i class="fas fa-book"></i>
-                                    <span>Reading</span>
-                                </div>
-                            </div>
-                        </section>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>
+          <b>
+            JAVA
+          </b>
+          ✦ SPRING BOOT ✦ REACT.JS ✦ MICROSERVICES ✦ REST APIs ✦ MONGODB ✦ MYSQL ✦ DOCKER ✦ GCP ✦ TYPESCRIPT ✦ JWT ✦
+          REDUX ✦ RABBITMQ ✦ REDIS ✦
+        </span>
+        <span>
+          <b>
+            JAVA
+          </b>
+          ✦ SPRING BOOT ✦ REACT.JS ✦ MICROSERVICES ✦ REST APIs ✦ MONGODB ✦ MYSQL ✦ DOCKER ✦ GCP ✦ TYPESCRIPT ✦ JWT ✦
+          REDUX ✦ RABBITMQ ✦ REDIS ✦
+        </span>
+      </div>
     </div>
-
-    <!-- Footer Section -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <span>DV</span>
-                    <span>Deepanshu Verma</span>
-                </div>
-                <div class="footer-links">
-                    <a href="#about">About</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#contact">Contact</a>
-                </div>
-                <div class="footer-social">
-                    <a href="https://github.com/deepanshu1531" target="_blank" rel="noopener noreferrer"><i
-                            class="fab fa-github"></i></a>
-                    <a href="https://linkedin.com/in/deepanshu-verma-299405195" target="_blank"
-                        rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
-                    <a href="mailto:vermadeepanshu201@gmail.com"><i class="fas fa-envelope"></i></a>
-                </div>
+    <section id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="kicker">
+              01 / About Me · System Profile
             </div>
-            <div class="footer-copyright">
-                <p>&copy; 2026 Deepanshu Verma. All rights reserved.</p>
-            </div>
+            <h2 class="section-title">
+              Hello, I'm
+              <em>
+                Deepanshu.
+              </em>
+            </h2>
+          </div>
+          <p class="section-note">
+            A full-stack developer focused on high-performance, scalable web applications and practical enterprise
+            engineering.
+          </p>
         </div>
-    </footer>
+        <div class="about-grid">
+          <div class="about-lead reveal">
+            Passionate Full Stack Developer with strong expertise in Java, Spring Boot, React.js and MongoDB, dedicated
+            to building high-performance, scalable and innovative web applications.
+          </div>
+          <div class="about-body reveal">
+            <p>
+              I focus on solving complex problems with modern technologies while delivering seamless user experiences
+              and reliable backend services.
+            </p>
+            <p>
+              My work spans digital onboarding, workflow orchestration, event planning, registration, ticketing,
+              analytics, gemstone spectral processing and secure project/employee APIs across enterprise client
+              environments.
+            </p>
+            <p>
+              Continuously exploring cutting-edge trends in software development to stay ahead of the curve, I am eager
+              to take on challenging projects that drive business growth while expanding my technical expertise in
+              advanced full stack development.
+            </p>
+            <div class="chips">
+              <span class="chip">
+                Full Stack Development
+              </span>
+              <span class="chip">
+                Problem Solving
+              </span>
+              <span class="chip">
+                Continuous Learning
+              </span>
+              <span class="chip">
+                API Integration
+              </span>
+              <span class="chip">
+                Microservice Architecture
+              </span>
+              <span class="chip">
+                Production Debugging
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="kicker">
+              02 / Technologies &amp; Tools
+            </div>
+            <h2 class="section-title">
+              From interface
+              <em>
+                to infrastructure.
+              </em>
+            </h2>
+          </div>
+          <p class="section-note">
+            Everything listed in the current portfolio is retained here, reorganized into a cleaner system.
+          </p>
+        </div>
+        <div class="expertise">
+          <article class="expert reveal">
+            <div class="expert-num">
+              01
+            </div>
+            <h3>
+              Backend Engineering
+            </h3>
+            <p>
+              Core Java, Advanced Java, Java Servlet, Spring MVC, Spring Boot, REST APIs, JWT Authentication, Node.js
+              and API integration.
+            </p>
+          </article>
+          <article class="expert reveal">
+            <div class="expert-num">
+              02
+            </div>
+            <h3>
+              Frontend Development
+            </h3>
+            <p>
+              React.js, Redux, JavaScript, TypeScript, HTML5, CSS, Bootstrap and responsive interface development.
+            </p>
+          </article>
+          <article class="expert reveal">
+            <div class="expert-num">
+              03
+            </div>
+            <h3>
+              Distributed Systems
+            </h3>
+            <p>
+              Microservice Architecture, RabbitMQ, Redis, REST APIs and production-oriented workflow processing.
+            </p>
+          </article>
+          <article class="expert reveal">
+            <div class="expert-num">
+              04
+            </div>
+            <h3>
+              Data, Cloud &amp; Tools
+            </h3>
+            <p>
+              MongoDB, MySQL, GCP, Docker, Jenkins, Git, GitHub, Eclipse, STS, IntelliJ, VS Code, Postman and MongoDB
+              Compass.
+            </p>
+          </article>
+        </div>
+        <div class="stack reveal">
+          <!-- LANGUAGES -->
+          <div class="stack-item">
+            Java (Core + Advanced)
+            <span>LANGUAGE</span>
+          </div>
+          <div class="stack-item">
+            JavaScript
+            <span>LANGUAGE</span>
+          </div>
+          <div class="stack-item">
+            TypeScript
+            <span>LANGUAGE</span>
+          </div>
+          <div class="stack-item">
+            SQL
+            <span>LANGUAGE</span>
+          </div>
+          <div class="stack-item">
+            HTML / CSS
+            <span>LANGUAGE</span>
+          </div>
 
-    <!-- Back to Top Button -->
-    <a href="#name" class="back-to-top" id="back-to-top">
-        <i class="fas fa-arrow-up"></i>
-    </a>
+          <!-- BACKEND -->
+          <div class="stack-item">
+            Spring Boot
+            <span>BACKEND</span>
+          </div>
+          <div class="stack-item">
+            Spring MVC
+            <span>BACKEND</span>
+          </div>
+          <div class="stack-item">
+            Node.js
+            <span>BACKEND</span>
+          </div>
 
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
-    <script>
-        // Loading animation
-        window.addEventListener('load', function () {
-            document.querySelector('.loader-wrapper').style.opacity = '0';
-            setTimeout(() => {
-                document.querySelector('.loader-wrapper').style.display = 'none';
-                initializeAnimations();
-            }, 500);
-        });
+          <!-- API / SECURITY -->
+          <div class="stack-item">
+            REST APIs
+            <span>API</span>
+          </div>
+          <div class="stack-item">
+            JWT Authentication
+            <span>SECURITY</span>
+          </div>
 
-        // Initialize animations and effects
-        function initializeAnimations() {
-            // Typing animation
-            const typingText = document.querySelector('.typing-text');
-            const words = ['Java & Spring Boot', 'React.js', 'MongoDB & MySQL', 'REST API', 'Microservices', 'RabbitMQ', ' and other Modern Web Technologies'];
-            let wordIndex = 0;
-            let charIndex = 0;
-            let isDeleting = false;
+          <!-- FRONTEND -->
+          <div class="stack-item">
+            React.js
+            <span>FRONTEND</span>
+          </div>
+          <div class="stack-item">
+            Redux
+            <span>FRONTEND</span>
+          </div>
 
-            function typeWriter() {
-                const currentWord = words[wordIndex];
+          <!-- DATABASES -->
+          <div class="stack-item">
+            MongoDB
+            <span>DATABASE</span>
+          </div>
+          <div class="stack-item">
+            MySQL
+            <span>DATABASE</span>
+          </div>
 
-                if (isDeleting) {
-                    typingText.textContent = currentWord.substring(0, charIndex - 1);
-                    charIndex--;
-                } else {
-                    typingText.textContent = currentWord.substring(0, charIndex + 1);
-                    charIndex++;
-                }
+          <!-- MESSAGING / CACHING -->
+          <div class="stack-item">
+            RabbitMQ
+            <span>MESSAGING</span>
+          </div>
+          <div class="stack-item">
+            Redis
+            <span>CACHING</span>
+          </div>
 
-                if (!isDeleting && charIndex === currentWord.length) {
-                    setTimeout(() => isDeleting = true, 2000);
-                } else if (isDeleting && charIndex === 0) {
-                    isDeleting = false;
-                    wordIndex = (wordIndex + 1) % words.length;
-                }
+          <!-- DEVOPS / CLOUD -->
+          <div class="stack-item">
+            Docker
+            <span>DEVOPS</span>
+          </div>
+          <div class="stack-item">
+            Jenkins
+            <span>CI/CD</span>
+          </div>
+          <div class="stack-item">
+            GCP
+            <span>CLOUD</span>
+          </div>
 
-                const speed = isDeleting ? 50 : 100;
-                setTimeout(typeWriter, speed);
-            }
+          <!-- TOOLS -->
+          <div class="stack-item">
+            Git / GitHub
+            <span>VERSION CONTROL</span>
+          </div>
+          <div class="stack-item">
+            MySQL Workbench
+            <span>TOOL</span>
+          </div>
+          <div class="stack-item">
+            IntelliJ
+            <span>TOOL</span>
+          </div>
+          <div class="stack-item">
+            VS Code
+            <span>TOOL</span>
+          </div>
+          <div class="stack-item">
+            Postman
+            <span>TOOL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="experience">
+      <div class="container experience">
+        <div class="reveal">
+          <div class="kicker">
+            03 / Experience
+          </div>
+          <h2 class="section-title">
+            A career in
+            <em>
+              delivery.
+            </em>
+          </h2>
+          <p class="section-note" style="margin-top:23px">
+            Enterprise software, client-facing delivery, full-stack development and backend engineering across Wipro,
+            Clinet, TCS and Virtusa.
+          </p>
+        </div>
+        <div class="timeline reveal">
+          <article class="job">
+            <div class="job-date">
+              08/2026 — PRESENT
+            </div>
+            <div>
+              <h3>
+                Virtusa Consulting Services
+              </h3>
+              <div class="job-role">
+                Sr. Software Engineer
+              </div>
+              <p>
+                Virtusa is a multinational corporation that provides information technology, consulting, and business
+                process services.
+              </p>
+              <ul>
+                <li>
+                  Developed and maintained full-stack applications for client projects.
+                </li>
+                <li>
+                  Collaborated with cross-functional teams to deliver high-quality software solutions.
+                </li>
+                <li>
+                  Implemented best practices in coding and system architecture.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <div class="job-date">
+              01/2026 — 06/2026
+            </div>
+            <div>
+              <h3>
+                Wipro Technologies
+              </h3>
+              <div class="job-role">
+                Sr. Software Developer
+              </div>
+              <p>
+                Indian multinational corporation providing information technology, consulting and business process
+                services.
+              </p>
+              <ul>
+                <li>
+                  Developed and maintained full-stack applications for client projects.
+                </li>
+                <li>
+                  Collaborated with cross-functional teams to deliver high-quality software solutions.
+                </li>
+                <li>
+                  Implemented best practices in coding and system architecture.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <div class="job-date">
+              05/2023 — 01/2026
+            </div>
+            <div>
+              <h3>
+                Clinet IT Solution
+              </h3>
+              <div class="job-role">
+                Sr. Software Engineer
+              </div>
+              <p>
+                Indian development and outsourcing consulting company.
+              </p>
+              <ul>
+                <li>
+                  Developed and maintained full-stack applications for client projects.
+                </li>
+                <li>
+                  Collaborated with cross-functional teams to deliver high-quality software solutions.
+                </li>
+                <li>
+                  Implemented best practices in coding and system architecture.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <div class="job-date">
+              10/2022 — 03/2023
+            </div>
+            <div>
+              <h3>
+                TATA Consultancy Services
+              </h3>
+              <div class="job-role">
+                System Engineer
+              </div>
+              <p>
+                Indian multinational information technology services and consulting company.
+              </p>
+              <ul>
+                <li>
+                  Developed and maintained full-stack applications for client projects.
+                </li>
+                <li>
+                  Collaborated with cross-functional teams to deliver high-quality software solutions.
+                </li>
+                <li>
+                  Implemented best practices in coding and system architecture.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <div class="job-date">
+              11/2020 — 10/2022
+            </div>
+            <div>
+              <h3>
+                Wipro Technologies
+              </h3>
+              <div class="job-role">
+                Project Engineer
+              </div>
+              <p>
+                Indian multinational corporation.
+              </p>
+              <ul>
+                <li>
+                  Worked on backend development for banking applications.
+                </li>
+                <li>
+                  Participated in all phases of the software development lifecycle.
+                </li>
+                <li>
+                  Provided technical support and troubleshooting for client systems.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="kicker">
+              04 / Projects
+            </div>
+            <h2 class="section-title">
+              The complete
+              <em>
+                project archive.
+              </em>
+            </h2>
+          </div>
+          <p class="section-note">
+            All 11 projects from the previous portfolio are retained, including personal projects and training
+            capstones.
+          </p>
+        </div>
+        <div class="projects-toolbar">
+          <button class="filter active" data-filter="all">
+            ALL 11
+          </button>
+          <button class="filter" data-filter="fullstack">
+            FULL STACK
+          </button>
+          <button class="filter" data-filter="backend">
+            BACKEND
+          </button>
+          <button class="filter" data-filter="frontend">
+            FRONTEND
+          </button>
+          <button class="filter" data-filter="personal">
+            PERSONAL
+          </button>
+        </div>
+        <div class="projects-grid">
+          <article class="project reveal" data-index="01" data-type="fullstack">
+            <div class="project-top">
+              <span>
+                WIPRO / 2026
+              </span>
+              <span>
+                FULL STACK
+              </span>
+            </div>
+            <h3>
+              DDCS Rule PAPI and GTU Fullfillment PAPI
+            </h3>
+            <p>
+              A digital onboarding and workflow orchestration platform used for customer onboarding journeys, request
+              validation, workflow management, notification processing, and integration with downstream fulfillment
+              services and a backend fulfillment platform.
+            </p>
+            <div class="project-details">
+              <b>
+                Client:
+              </b>
+              Wipro Client Project — Rule PAPI and Fullfilment PAPI
+            </div>
+            <div class="project-tags">
+              <span>
+                Java
+              </span>
+              <span>
+                Spring Boot
+              </span>
+              <span>
+                SQL
+              </span>
+              <span>
+                Microservices
+              </span>
+              <span>
+                REST API
+              </span>
+            </div>
+            <div class="project-arrow">
+              ↗
+            </div>
+            <button class="case-btn" data-project="0" type="button">
+              OPEN CASE STUDY ↗
+            </button>
+          </article>
+          <article class="project reveal" data-index="02" data-type="fullstack">
+            <div class="project-top">
+              <span>
+                CLINET / 2023
+              </span>
+              <span>
+                FULL STACK
+              </span>
+            </div>
+            <h3>
+              ES - Event Management &amp; Automation System
+            </h3>
+            <p>
+              An automated platform for event planning, registration, ticketing, and management with real-time analytics
+              to track performance.
+            </p>
+            <div class="project-details">
+              <b>
+                Client:
+              </b>
+              Clinet Client Project — ES
+            </div>
+            <div class="project-tags">
+              <span>
+                Java
+              </span>
+              <span>
+                Spring Boot
+              </span>
+              <span>
+                React.js
+              </span>
+              <span>
+                SQL
+              </span>
+              <span>
+                Microservices
+              </span>
+              <span>
+                REST API
+              </span>
+            </div>
+            <div class="project-arrow">
+              ↗
+            </div>
+            <button class="case-btn" data-project="1" type="button">
+              OPEN CASE STUDY ↗
+            </button>
+          </article>
+          <article class="project reveal" data-index="03" data-type="fullstack">
+            <div class="project-top">
+              <span>
+                TCS / 2022
+              </span>
+              <span>
+                FULL STACK
+              </span>
+            </div>
+            <h3>
+              Spectrum Application
+            </h3>
+            <p>
+              Developed a comprehensive full-stack application for GIA with robust architecture, featuring advanced data
+              processing and user management capabilities.
+            </p>
+            <div class="project-details">
+              <b>
+                Client:
+              </b>
+              TCS Client Project — Spectrum Application
+            </div>
+            <div class="project-tags">
+              <span>
+                Java
+              </span>
+              <span>
+                Spring Boot
+              </span>
+              <span>
+                React.js
+              </span>
+              <span>
+                SQL
+              </span>
+            </div>
+            <div class="project-arrow">
+              ↗
+            </div>
+            <button class="case-btn" data-project="2" type="button">
+              OPEN CASE STUDY ↗
+            </button>
+          </article>
+          <article class="project reveal" data-index="04" data-type="backend">
+            <div class="project-top">
+              <span>
+                WIPRO / 2021
+              </span>
+              <span>
+                BACKEND
+              </span>
+            </div>
+            <h3>
+              CSC API
+            </h3>
+            <p>
+              Backend system created to manage comprehensive project details and employee information for client
+              projects. The system streamlines operations by automating workflows, ensuring data accuracy, and providing
+              secure APIs for seamless integration with other modules.
+            </p>
+            <div class="project-details">
+              <b>
+                Client:
+              </b>
+              Wipro Client Project — CSC API
+            </div>
+            <div class="project-tags">
+              <span>
+                Java
+              </span>
+              <span>
+                Spring Boot
+              </span>
+              <span>
+                SQL
+              </span>
+              <span>
+                Microservices
+              </span>
+              <span>
+                REST API
+              </span>
+            </div>
+            <div class="project-arrow">
+              ↗
+            </div>
+            <button class="case-btn" data-project="3" type="button">
+              OPEN CASE STUDY ↗
+            </button>
+          </article>
+          <article class="project reveal" data-index="05" data-type="frontend">
+            <div class="project-top">
+              <span>
+                WIPRO / 2020
+              </span>
+              <span>
+                FRONTEND
+              </span>
+            </div>
+            <h3>
+              Issue Tracking Application
+            </h3>
+            <p>
+              A comprehensive issue tracking system allowing authenticated users to manage issues with full CRUD
+              operations. Features user authentication, real-time updates, and intuitive interface design.
+            </p>
+            <div class="project-details">
+              <b>
+                Client:
+              </b>
+              Wipro — FED Training Capstone Project
+            </div>
+            <div class="project-tags">
+              <span>
+                React.js
+              </span>
+              <span>
+                JSON Server
+              </span>
+              <span>
+                REST API
+              </span>
+              <span>
+                Authentication
+              </span>
+            </div>
+            <div class="project-arrow">
+              ↗
+            </div>
+            <button class="case-btn" data-project="4" type="button">
+              OPEN CASE STUDY ↗
+            </button>
+          </article>
+          <article class="project reveal" data-index="06" data-type="frontend">
+            <div class="project-top">
+              <span>
+                WIPRO / 2021
+              </span>
+              <span>
+                FRONTEND
+              </span>
+            </div>
+            <h3>
+              Image Slider
+            </h3>
+            <p>
+              A dynamic React application component that randomly selects and displays images from a collection of 1000+
+              internet images, featuring smooth transitions and responsive design.
+            </p>
+            <div class="project-details">
+              <b>
+                Client:
+              </b>
+              Wipro — Microsoft Project
+            </div>
+            <div class="project-tags">
+              <span>
+                React.js
+              </span>
+              <span>
+                JavaScript
+              </span>
+              <span>
+                CSS3
+              </span>
+              <span>
+                API Integration
+              </span>
+            </div>
+            <div class="project-arrow">
+              ↗
+            </div>
+            <button class="case-btn" data-project="5" type="button">
+              OPEN CASE STUDY ↗
+            </button>
+          </article>
+          <article class="project reveal" data-index="07" data-type="personal fullstack">
+            <div class="project-top">
+              <span>
+                PERSONAL / 2025
+              </span>
+              <span>
+                FULL STACK
+              </span>
+            </div>
+            <h3>
+              Friday AI - Chatbot
+            </h3>
+            <p>
+              An intelligent chatbot application with 3D avatar interface, natural language processing, and voice
+              interaction capabilities for enhanced user experience.
+            </p>
+            <div class="project-details">
+              <b>
+                Type:
+              </b>
+              Personal Project
+            </div>
+            <div class="project-tags">
+              <span>
+                Next.js
+              </span>
+              <span>
+                TypeScript
+              </span>
+              <span>
+                MongoDB
+              </span>
+              <span>
+                AI/ML
+              </span>
+            </div>
+            <div class="project-arrow">
+              ↗
+            </div>
+            <button class="case-btn" data-project="6" type="button">
+              OPEN CASE STUDY ↗
+            </button>
+          </article>
+          <article class="project reveal" data-index="08" data-type="personal fullstack">
+            <div class="project-top">
+              <span>
+                PERSONAL / 2025
+              </span>
+              <span>
+                FULL STACK
+              </span>
+            </div>
+            <h3>
+              RTCT - Real Time Collaboration Tool
+            </h3>
+            <p>
+              A real-time collaboration platform with task tracking, file sharing, and communication features designed
+              for remote teams and distributed workflows.
+            </p>
+            <div class="project-details">
+              <b>
+                Type:
+              </b>
+              Personal Project
+            </div>
+            <div class="project-tags">
+              <span>
+                React.js
+              </span>
+              <span>
+                Java
+              </span>
+              <span>
+                Spring Boot
+              </span>
+              <span>
+                MongoDB
+              </span>
+            </div>
+            <div class="project-arrow">
+              ↗
+            </div>
+            <button class="case-btn" data-project="7" type="button">
+              OPEN CASE STUDY ↗
+            </button>
+          </article>
+          <article class="project reveal" data-index="09" data-type="personal fullstack">
+            <div class="project-top">
+              <span>
+                PERSONAL / 2023
+              </span>
+              <span>
+                FULL STACK
+              </span>
+            </div>
+            <h3>
+              Eisteddfod Web Application
+            </h3>
+            <p>
+              A comprehensive school web application with various modules for administration, teachers, and students,
+              featuring grade management and communication tools.
+            </p>
+            <div class="project-details">
+              <b>
+                Type:
+              </b>
+              Personal Project
+            </div>
+            <div class="project-tags">
+              <span>
+                Node.js
+              </span>
+              <span>
+                Hapi.js
+              </span>
+              <span>
+                React.js
+              </span>
+              <span>
+                MongoDB
+              </span>
+            </div>
+            <div class="project-arrow">
+              ↗
+            </div>
+            <button class="case-btn" data-project="8" type="button">
+              OPEN CASE STUDY ↗
+            </button>
+          </article>
+          <article class="project reveal" data-index="10" data-type="personal fullstack">
+            <div class="project-top">
+              <span>
+                PERSONAL / 2024
+              </span>
+              <span>
+                FULL STACK
+              </span>
+            </div>
+            <h3>
+              Billbook
+            </h3>
+            <p>
+              A REST Web application for managing customer and sales details of a jewelry shop with Google Sheets as
+              database, featuring inventory and billing management.
+            </p>
+            <div class="project-details">
+              <b>
+                Type:
+              </b>
+              Personal Project
+            </div>
+            <div class="project-tags">
+              <span>
+                Google Apps Script
+              </span>
+              <span>
+                React.js
+              </span>
+              <span>
+                Google Sheets API
+              </span>
+              <span>
+                REST API
+              </span>
+            </div>
+            <div class="project-arrow">
+              ↗
+            </div>
+            <button class="case-btn" data-project="9" type="button">
+              OPEN CASE STUDY ↗
+            </button>
+          </article>
+          <article class="project reveal" data-index="11" data-type="personal frontend">
+            <div class="project-top">
+              <span>
+                PERSONAL / 2024
+              </span>
+              <span>
+                FRONTEND
+              </span>
+            </div>
+            <h3>
+              MyBrowser-Editor
+            </h3>
+            <p>
+              A powerful React component designed for rich text and Java code editing, featuring Monaco Editor
+              integration with syntax highlighting, theme toggling, and advanced formatting options.
+            </p>
+            <div class="project-details">
+              <b>
+                Type:
+              </b>
+              Personal Project
+            </div>
+            <div class="project-tags">
+              <span>
+                React.js
+              </span>
+              <span>
+                Monaco Editor
+              </span>
+              <span>
+                JavaScript
+              </span>
+              <span>
+                CSS3
+              </span>
+            </div>
+            <div class="project-arrow">
+              ↗
+            </div>
+            <button class="case-btn" data-project="10" type="button">
+              OPEN CASE STUDY ↗
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="kicker">
+              05 / Architecture
+            </div>
+            <h2 class="section-title">
+              How I think about
+              <em>
+                systems.
+              </em>
+            </h2>
+          </div>
+          <p class="section-note">
+            A visual representation of the technologies and architecture patterns used across the portfolio.
+          </p>
+        </div>
+        <div class="architecture reveal">
+          <div class="arch-flow">
+            <div class="arch-node">
+              <small>
+                CLIENT
+              </small>
+              <b>
+                React.js
+              </b>
+            </div>
+            <div class="arrow">
+              →
+            </div>
+            <div class="arch-node">
+              <small>
+                API
+              </small>
+              <b>
+                REST APIs
+              </b>
+            </div>
+            <div class="arrow">
+              →
+            </div>
+            <div class="arch-node">
+              <small>
+                SERVICES
+              </small>
+              <b>
+                Spring Boot
+              </b>
+            </div>
+            <div class="arrow">
+              →
+            </div>
+            <div class="arch-node">
+              <small>
+                ARCHITECTURE
+              </small>
+              <b>
+                Microservices
+              </b>
+            </div>
+            <div class="arrow">
+              →
+            </div>
+            <div class="arch-node">
+              <small>
+                DATA
+              </small>
+              <b>
+                MongoDB / MySQL
+              </b>
+            </div>
+            <div class="arrow">
+              →
+            </div>
+            <div class="arch-node">
+              <small>
+                MESSAGING
+              </small>
+              <b>
+                RabbitMQ / Redis
+              </b>
+            </div>
+            <div class="arrow">
+              →
+            </div>
+            <div class="arch-node">
+              <small>
+                DELIVERY
+              </small>
+              <b>
+                Docker / GCP / Jenkins
+              </b>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="kicker">
+              06 / Education &amp; Credentials
+            </div>
+            <h2 class="section-title">
+              Foundation &amp;
+              <em>
+                growth.
+              </em>
+            </h2>
+          </div>
+        </div>
+        <div class="edu-grid">
+          <div class="info-card reveal">
+            <small>
+              EDUCATION
+            </small>
+            <h3>
+              B.E. in Computer Science Engineering
+            </h3>
+            <p>
+              Global Nature Care Sangathan's Group of Institutions
+            </p>
+            <p>
+              08/2016 — 06/2020
+            </p>
+            <div style="height:18px">
+            </div>
+            <h3>
+              Higher Secondary
+            </h3>
+            <p>
+              Symbiosis Hr. Sec School
+            </p>
+            <p>
+              04/2014 — 03/2016
+            </p>
+            <div style="height:18px">
+            </div>
+            <h3>
+              Secondary School
+            </h3>
+            <p>
+              St. Xavier's High School
+            </p>
+            <p>
+              04/2012 — 03/2014
+            </p>
+          </div>
+          <div class="info-card reveal">
+            <small>
+              CERTIFICATIONS
+            </small>
+            <div class="certs">
+              <div class="cert">
+                <b>
+                  C, C++, Core Java, Advanced Java
+                </b>
+                <span>
+                  TCS iON
+                </span>
+              </div>
+              <div class="cert">
+                <b>
+                  React JS
+                </b>
+                <span>
+                  Wipro
+                </span>
+              </div>
+            </div>
+            <div style="height:18px">
+            </div>
+            <small>
+              TRAINING / COURSES
+            </small>
+            <div class="certs">
+              <div class="cert">
+                <b>
+                  C programming language
+                </b>
+                <span>
+                  TCS iON
+                </span>
+              </div>
+              <div class="cert">
+                <b>
+                  Java (core + advanced)
+                </b>
+                <span>
+                  TCS iON
+                </span>
+              </div>
+              <div class="cert">
+                <b>
+                  Vocational training
+                </b>
+                <span>
+                  Profound academy Pune
+                </span>
+              </div>
+              <div class="cert">
+                <b>
+                  Java J2ee
+                </b>
+                <span>
+                  Wipro
+                </span>
+              </div>
+              <div class="cert">
+                <b>
+                  FED React.js
+                </b>
+                <span>
+                  Wipro
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="misc">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="kicker">
+              07 / More about me
+            </div>
+            <h2 class="section-title">
+              Details that
+              <em>
+                complete the profile.
+              </em>
+            </h2>
+          </div>
+        </div>
+        <div class="misc-grid">
+          <div class="misc-card reveal">
+            <h3>
+              Languages
+            </h3>
+            <div class="misc-list">
+              <div class="lang-row">
+                <span>
+                  English — Proficient
+                </span>
+                <span class="dots">
+                  <i class="dot on">
+                  </i>
+                  <i class="dot on">
+                  </i>
+                  <i class="dot on">
+                  </i>
+                  <i class="dot on">
+                  </i>
+                  <i class="dot">
+                  </i>
+                </span>
+              </div>
+              <div class="lang-row">
+                <span>
+                  Hindi — Native
+                </span>
+                <span class="dots">
+                  <i class="dot on">
+                  </i>
+                  <i class="dot on">
+                  </i>
+                  <i class="dot on">
+                  </i>
+                  <i class="dot on">
+                  </i>
+                  <i class="dot on">
+                  </i>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="misc-card reveal">
+            <h3>
+              Interests
+            </h3>
+            <div class="interest">
+              <span>
+                Drawing
+              </span>
+              <span>
+                Coding
+              </span>
+              <span>
+                Reading
+              </span>
+            </div>
+          </div>
+          <div class="misc-card reveal">
+            <h3>
+              Awards
+            </h3>
+            <div class="award">
+              <div class="award-icon">
+                ◈
+              </div>
+              <div>
+                <b style="font-size:12px">
+                  Hackathon 2018
+                </b>
+                <p style="color:#777;font-size:10px;margin-top:5px">
+                  Participation in Hackathon 2018 — Global Nature Care Sangathan
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="misc-card reveal">
+            <h3>
+              Find Me Online
+            </h3>
+            <div class="online">
+              <a href="https://linkedin.com/in/deepanshu-verma-299405195" rel="noopener" target="_blank">
+                LinkedIn ↗
+              </a>
+              <a href="https://github.com/deepanshu1531" rel="noopener" target="_blank">
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="resume">
+      <div class="container">
+        <div class="resume reveal">
+          <div>
+            <div class="kicker">
+              Resume
+            </div>
+            <h3>
+              Keep the complete resume with you.
+            </h3>
+            <p>
+              Open or download the latest resume used as the source for this portfolio.
+            </p>
+          </div>
+          <a class="btn primary" download="" href="assets/Deepanshu-Verma-Resume.pdf" target="_blank">
+            DOWNLOAD RESUME ↓
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="kicker">
+            08 / Contact Me
+          </div>
+          <h2>
+            Let's build something
+            <span>
+              useful.
+            </span>
+          </h2>
+          <div class="contact-bottom">
+            <div class="contact-links">
+              <a href="mailto:vermadeepanshu201@gmail.com">
+                EMAIL ↗
+              </a>
+              <a href="tel:+919131283011">
+                CALL ↗
+              </a>
+              <a href="https://github.com/deepanshu1531" rel="noopener" target="_blank">
+                GITHUB ↗
+              </a>
+              <a href="https://linkedin.com/in/deepanshu-verma-299405195" rel="noopener" target="_blank">
+                LINKEDIN ↗
+              </a>
+            </div>
+            <div class="contact-email">
+              vermadeepanshu201@gmail.com
+              <br />
+              +91-9131283011
+              <br />
+              deepanshu1531.github.io/portfolio
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div aria-hidden="true" class="project-modal" id="projectModal">
+      <div class="project-modal-backdrop" data-close-modal="">
+      </div>
+      <div aria-labelledby="modalTitle" aria-modal="true" class="project-modal-dialog" role="dialog">
+        <button aria-label="Close case study" class="modal-close" data-close-modal="" type="button">
+          ×
+        </button>
+        <div class="modal-index" id="modalIndex">
+          01
+        </div>
+        <div class="modal-kicker" id="modalKicker">
+          PROJECT CASE STUDY
+        </div>
+        <h2 id="modalTitle">
+          Project
+        </h2>
+        <div class="modal-meta" id="modalMeta">
+        </div>
+        <div class="modal-grid">
+          <div>
+            <div class="modal-label">
+              OVERVIEW
+            </div>
+            <p id="modalDescription">
+            </p>
+          </div>
+          <div>
+            <div class="modal-label">
+              CLIENT / TYPE
+            </div>
+            <p id="modalClient">
+            </p>
+          </div>
+        </div>
+        <div class="modal-stack">
+          <div class="modal-label">
+            TECHNOLOGY STACK
+          </div>
+          <div class="project-tags" id="modalTags">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <span>
+            DEEPANSHU VERMA · PROJECT ARCHIVE
+          </span>
+          <button class="btn" data-close-modal="" type="button">
+            CLOSE ↗
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <span>
+        © 2026 Deepanshu Verma. All rights reserved.
+      </span>
+      <span>
+        JAVA · SPRING BOOT · REACT.JS · MICROSERVICES · MONGODB · MYSQL
+      </span>
+    </div>
+  </footer>
+  <a aria-label="Back to top" class="top" href="#home" id="top">
+    ↑
+  </a>
+  <button aria-label="Toggle theme" class="theme" id="theme">
+    ☾
+  </button>
 
-            if (typingText) typeWriter();
-
-            // Counter animation
-            const counters = document.querySelectorAll('.stat-number');
-            counters.forEach(counter => {
-                const target = parseInt(counter.getAttribute('data-count'));
-                let count = 0;
-                const increment = target / 100;
-
-                const updateCounter = () => {
-                    if (count < target) {
-                        count += increment;
-                        counter.textContent = Math.ceil(count);
-                        setTimeout(updateCounter, 20);
-                    } else {
-                        counter.textContent = target;
-                    }
-                };
-
-                setTimeout(updateCounter, 1000);
-            });
-
-            // Particle animation
-            createParticles();
-        }
-
-        // Particle system
-        function createParticles() {
-            const particlesContainer = document.querySelector('.hero-particles');
-            if (!particlesContainer) return;
-
-            for (let i = 0; i < 50; i++) {
-                const particle = document.createElement('div');
-                particle.className = 'particle';
-                particle.style.left = Math.random() * 100 + '%';
-                particle.style.animationDelay = Math.random() * 20 + 's';
-                particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
-                particlesContainer.appendChild(particle);
-            }
-        }
-
-        // Dark mode toggle
-        document.addEventListener('DOMContentLoaded', () => {
-            const darkModeToggle = document.getElementById('dark-mode-toggle');
-            const darkModeIcon = document.getElementById('dark-mode-icon');
-            const profilePicture = document.querySelector('.profile-picture');
-
-            if (localStorage.getItem('dark-mode') === 'enabled') {
-                document.body.classList.add('dark-mode');
-                darkModeIcon.classList.replace('fa-moon', 'fa-sun');
-                if (profilePicture) profilePicture.src = './img-N.jpg';
-            }
-
-            darkModeToggle.addEventListener('click', () => {
-                document.body.classList.toggle('dark-mode');
-                const isDarkMode = document.body.classList.contains('dark-mode');
-
-                localStorage.setItem('dark-mode', isDarkMode ? 'enabled' : 'disabled');
-                darkModeIcon.classList.toggle('fa-moon', !isDarkMode);
-                darkModeIcon.classList.toggle('fa-sun', isDarkMode);
-                if (profilePicture) profilePicture.src = isDarkMode ? './img-N.jpg' : './img-D.jpg';
-            });
-
-            // Show more projects
-            const showMoreBtn = document.getElementById('show-more-projects');
-            const moreProjects = document.getElementById('more-projects');
-
-            if (showMoreBtn && moreProjects) {
-                showMoreBtn.addEventListener('click', () => {
-                    const isVisible = moreProjects.classList.contains('show');
-
-                    if (isVisible) {
-                        // Hide projects
-                        moreProjects.classList.remove('show');
-                        showMoreBtn.textContent = 'Show More Projects';
-
-                        // Scroll to projects section
-                        setTimeout(() => {
-                            document.getElementById('projects').scrollIntoView({
-                                behavior: 'smooth',
-                                block: 'start'
-                            });
-                        }, 300);
-                    } else {
-                        // Show projects
-                        moreProjects.classList.add('show');
-                        showMoreBtn.textContent = 'Show Less Projects';
-
-                        // Trigger staggered animations
-                        const projectCards = moreProjects.querySelectorAll('.project-card');
-                        projectCards.forEach((card, index) => {
-                            card.style.animationDelay = `${(index + 1) * 0.1}s`;
-                        });
-
-                        // Smooth scroll to show the new projects
-                        setTimeout(() => {
-                            moreProjects.scrollIntoView({
-                                behavior: 'smooth',
-                                block: 'start'
-                            });
-                        }, 100);
-                    }
-                });
-            }
-
-            // Back to top button
-            const backToTopBtn = document.getElementById('back-to-top');
-            window.addEventListener('scroll', () => {
-                if (window.pageYOffset > 300) {
-                    backToTopBtn.classList.add('show');
-                } else {
-                    backToTopBtn.classList.remove('show');
-                }
-            });
-
-            // Remove the smooth scrolling prevention for anchor links
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function (e) {
-                    // Only prevent default if it's not an external link
-                    if (this.getAttribute('href').startsWith('#') &&
-                        !this.hasAttribute('target') &&
-                        !this.hasAttribute('download')) {
-                        e.preventDefault();
-                        const target = document.querySelector(this.getAttribute('href'));
-                        if (target) {
-                            window.scrollTo({
-                                top: target.offsetTop - 80,
-                                behavior: 'smooth'
-                            });
-                        }
-                    }
-                    // Let default behavior handle other cases (external links, downloads, etc.)
-                });
-            });
-
-            // Enhanced scroll animations
-            const animateElements = document.querySelectorAll('.animate__animated');
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add(entry.target.dataset.animate);
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.1 });
-
-            animateElements.forEach(element => {
-                element.dataset.animate = element.classList.contains('animate__fadeInLeft') ?
-                    'animate__fadeInLeft' : element.classList.contains('animate__fadeInRight') ?
-                        'animate__fadeInRight' : 'animate__fadeInUp';
-                observer.observe(element);
-            });
-
-            // Skill bar animations
-            const skillBars = document.querySelectorAll('.skill-progress');
-            const skillObserver = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const width = entry.target.style.width;
-                        entry.target.style.width = '0%';
-                        setTimeout(() => {
-                            entry.target.style.width = width;
-                        }, 200);
-                        skillObserver.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.5 });
-
-            skillBars.forEach(bar => {
-                skillObserver.observe(bar);
-            });
-
-            // Navbar scroll effect
-            const navbar = document.querySelector('.navbar');
-            window.addEventListener('scroll', () => {
-                if (window.scrollY > 100) {
-                    navbar.classList.add('scrolled');
-                } else {
-                    navbar.classList.remove('scrolled');
-                }
-            });
-
-            // Smooth reveal animations for cards
-            const cards = document.querySelectorAll('.project-card, .highlight-card, .timeline-content');
-            const cardObserver = new IntersectionObserver((entries) => {
-                entries.forEach((entry, index) => {
-                    if (entry.isIntersecting) {
-                        setTimeout(() => {
-                            entry.target.style.opacity = '1';
-                            entry.target.style.transform = 'translateY(0)';
-                        }, index * 100);
-                        cardObserver.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.1 });
-
-            cards.forEach(card => {
-                card.style.opacity = '0';
-                card.style.transform = 'translateY(30px)';
-                card.style.transition = 'all 0.6s cubic-bezier(0.4, 0, 0.2, 1)';
-                cardObserver.observe(card);
-            });
-
-            // CTA button animations
-            const ctaButtons = document.querySelectorAll('.cta-button');
-            ctaButtons.forEach(button => {
-                button.addEventListener('mouseenter', () => {
-                    gsap.to(button, {
-                        scale: 1.05,
-                        duration: 0.3,
-                        ease: "power2.out"
-                    });
-                });
-
-                button.addEventListener('mouseleave', () => {
-                    gsap.to(button, {
-                        scale: 1,
-                        duration: 0.3,
-                        ease: "power2.out"
-                    });
-                });
-            });
-
-            // Remove context menu prevention to ensure all links work
-            // document.addEventListener("contextmenu", (event) => event.preventDefault());
-        });
-
-        // Remove DevTools detection as it might interfere with functionality
-        // let devtoolsOpened = false;
-        // function detectDevTools() {
-        //     const threshold = 160;
-        //     const isOpen = window.outerWidth - window.innerWidth > threshold ||
-        //         window.outerHeight - window.innerHeight > threshold;
-
-        //     if (isOpen && !devtoolsOpened) {
-        //         devtoolsOpened = true;
-        //         document.body.innerHTML = `
-        //             <div class="devtools-warning">
-        //                 <h1>Access Restricted</h1>
-        //                 <p>Please close developer tools to continue.</p>
-        //             </div>
-        //         `;
-        //     }
-        // }
-        // setInterval(detectDevTools, 1000);
-    </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/DRACOLoader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+  <script src="script.js"></script>
 </body>
 
 </html>
